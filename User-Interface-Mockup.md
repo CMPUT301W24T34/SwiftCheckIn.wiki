@@ -1,4 +1,5 @@
 ![1](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/5f9def5f-6caf-487f-9b39-558ef65b374a)
+This photo is event page.
 ![2](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/9addb6f0-4f5e-44fa-96b7-119403ec64a2)
 ![3](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/7fdb76a6-b084-4e8d-9be0-e828902494b5)
 ![4](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/04937ec4-8216-44a8-8a05-d6b9bad99709)
