@@ -1,1 +1,1 @@
-User Interface Mockup
+<a href="https://github.com/CMPUT301W24T34/SwiftCheckIn/wiki/User-Interface-Mockup">User Interface Mockup</a>
