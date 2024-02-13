@@ -1,15 +1,3 @@
-![1](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/5f9def5f-6caf-487f-9b39-558ef65b374a)
-This photo is event page.
-![2](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/9addb6f0-4f5e-44fa-96b7-119403ec64a2)
-![3](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/7fdb76a6-b084-4e8d-9be0-e828902494b5)
-![4](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/04937ec4-8216-44a8-8a05-d6b9bad99709)
-![5](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/ba3d9415-69b5-4dcd-a092-c55dddc116f5)
-![6](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/8cfd9816-a7c3-46ac-80df-054b63235451)
-![7](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/66d9d3b0-88af-43ef-9c22-4a1e57253ef1)
-![8](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/f228992a-a768-453a-a173-00d51a7d59b2)
-![9](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/5124f204-8aa5-4d5f-b0a7-af17088ba3ef)
-![10](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/2ee6c103-1955-45a2-b6b5-2df6b7eba195)
-![11](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/dc60d53f-148d-49ac-85b2-c33af3a6f6fd)
-![12](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/f4581bc3-1f5c-45f6-a9b6-b5dc960d5ddb)
-![13](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/ea033b1f-c8ae-46af-ab97-830dfa9ea68d)
-![14](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/f6b51175-3aa7-4c95-a355-cf507fbfc2fa)
+
+![Untitled (1)](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/7ef9b43a-12d2-463a-8711-dc181e3437a6)
+
