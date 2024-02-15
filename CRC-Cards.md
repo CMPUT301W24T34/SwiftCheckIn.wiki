@@ -10,7 +10,7 @@ Attendees
 | Browse Events.  | Attendance List  |
 | View event details and notifications.  | Map  |
 | Attendees receive notifications from the organizer about the event.   | Profile System  |
-| Once an attendee checks in their location is shown on a map  | Scanner  |
+| Once an attendee checks in their location is shown on a map.  | Scanner  |
 
 
 
