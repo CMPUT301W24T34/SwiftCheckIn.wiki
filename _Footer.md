@@ -12,3 +12,5 @@
 
 <a href="https://github.com/CMPUT301W24T34/SwiftCheckIn/wiki/Storyboard-Flow-%E2%80%90-Attendee">Story board Flow-Attendee</a>
 
+
+<a href="https://github.com/CMPUT301W24T34/SwiftCheckIn/wiki/CRC-Cards">CRC- Cards</a>
