@@ -10,7 +10,7 @@
 
 * Risk depends on how much impact the task will have on the rest of the project and may change overtime based on consensus. As for the ranking, the risk of an issue is categorized as Low, Medium, or High.
 
-* What we expect to get done by Project Part 3 has been set as a milestone by the name of Project Part 3. We expect to get 17 stories done.
+* What we expect to get done by Project Part 3 has been set as a milestone by the name of Project Part 3. The team expects to get 17 stories done by March 8th, 2024.
 
 
 # Pictures of the Issues
