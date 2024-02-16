@@ -10,6 +10,8 @@
 
 * Risk depends on how much impact the task will have on the rest of the project and may change overtime based on consensus. As for the ranking, the risk of an issue is categorized as Low, Medium, or High.
 
+* What we expect to get done by Project Part 3 has been set as a milestone by the name of Project Part 3. We expect to get 17 stories done.
+
 
 # Pictures of the Issues
 
@@ -68,3 +70,8 @@ US 04.05.01
 
 US 03.02.01
 <img width="1512" alt="Screenshot 2024-02-12 at 4 20 08 PM" src="https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/125222183/64c35334-3d3d-482f-ada7-ff42d7ab2706">
+
+
+## Milestone Example
+<img width="1512" alt="Screenshot 2024-02-15 at 6 25 09 PM" src="https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/125222183/248b8e9b-8516-40fe-ad1c-83103eb4fca0">
+
