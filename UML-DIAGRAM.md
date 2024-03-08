@@ -1,3 +1,3 @@
-UML DIAGRAM - PROJECT PART 2 (ALL CLASSES)
+UML DIAGRAM - PROJECT PART 3
+ ![Project part 3 UML-3](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/cc720166-40a0-42ec-b2ac-a6979a61c87d)
 
-![Project part 3 UML-2](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/9bd33d50-bd3a-433c-b0a0-8ff44117470f)
