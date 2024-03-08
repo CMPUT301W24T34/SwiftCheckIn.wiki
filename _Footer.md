@@ -15,3 +15,5 @@
 <a href="https://github.com/CMPUT301W24T34/SwiftCheckIn/wiki/CRC-Cards">CRC- Cards</a>
 
 <a href="https://github.com/CMPUT301W24T34/SwiftCheckIn/wiki/Backlog-for-Project-Part-2#profile">Product Backlog</a>
+
+<a href="https://github.com/CMPUT301W24T34/SwiftCheckIn/wiki/UML-DIAGRAM">UML DIAGRAM</a>
