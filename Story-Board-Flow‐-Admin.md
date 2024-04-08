@@ -1,3 +1,4 @@
 Story board Flow - Admin
 
-![Untitled](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/94921692/662e0668-7d55-46d8-a0ed-0cf27fe0ceb6)
+![storyboard admin](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/c789ec60-635a-4a86-aeae-14b09e353746)
+
