@@ -1,4 +1,4 @@
  User Interface Mockup ‐ Organiser
-<img width="3820" alt="Untitled-2" src="https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/fddcc74c-bafd-49e5-b43f-94c4854511b7">
+<img width="3821" alt="mockup organiser final part" src="https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/7a23f705-6c22-4897-b310-19d2b1796970">
 
 
