@@ -1,5 +1,6 @@
 User Interface Mockup - Attendee
-![mockup attendee](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/ba7c6c4a-7f63-49b6-bb3b-e438a9c17726)
+![mockup attendee final part](https://github.com/CMPUT301W24T34/SwiftCheckIn/assets/113479636/96b06346-6f9d-44b5-a912-e44feb20b4ef)
+
 
 
 
